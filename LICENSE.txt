@@ -1,5 +1,6 @@
 The MIT License (MIT)
 
+Copyright (c) 2025-present K. S. Ernest (iFire) Lee
 Copyright (c) 2021 bd_
 Portions copyright (c) 2015 Unity Technologies
 Portions copyright (c) 2017 Super Systems Softworks LLC

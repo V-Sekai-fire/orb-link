@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = https://github.com/vr-voyage/vrchat-glb-loader
+	branch = main
+	commit = 387fae2e60c30aff6a667a05f092be2534ae932d
+	parent = 47c9d4314928ee61fca584810cd3119c940f9ee9
+	method = merge
+	cmdver = 0.4.9
